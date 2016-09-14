@@ -10,12 +10,9 @@ We will be using Python for the rest of the class. The easiest way to install Py
 
 Download the appropriate version of Anaconda for your system at [Anaconda](https://www.continuum.io/downloads).   Save to your downloads folder. 
 
-*Right-click on the file and run as Administrator.
-
-*Accept the terms.
-
-*Select install for all users and click next.
-
-*Use the default installation directory.
+* Right-click on the file and run as Administrator.
+* Accept the terms.
+* Select install for all users and click next.
+* Use the default installation directory.
 
 
