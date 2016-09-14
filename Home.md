@@ -15,4 +15,6 @@ Download the appropriate version of Anaconda for your system at [Anaconda](https
 * Select install for all users and click next.
 * Use the default installation directory.
 
+The installation will take a while so be patient.
+
 
